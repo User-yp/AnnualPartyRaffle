@@ -1,0 +1,28 @@
+# Dependencies and build output
+node_modules/
+dist/
+release/
+release-*/
+out/
+
+# Temporary visual and application test data
+.screenshots/
+.chrome-smoke/
+.edge-smoke/
+.app-smoke-data/
+.preview-data/
+.ui-smoke*/
+.visual-smoke*/
+.table-smoke/
+Snipaste_*.jpg
+
+# Logs and temporary files
+*.log
+*.tmp
+npm-debug.log*
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
